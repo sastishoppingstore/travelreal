@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /customer/
+Disallow: /api/
+Disallow: /includes/
+Disallow: /install/
+
+Sitemap: https://worldlink.com/sitemap.xml
